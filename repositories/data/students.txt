@@ -1,0 +1,2 @@
+103,Mr.Student,student@aiub.edu,erihef,Male,18,Mirpur,0,0.0
+107,Mr.OGGY,oggy@student,87585287,Male,25,mirpur,0,0.0
